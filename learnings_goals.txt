@@ -1,0 +1,5 @@
+
+1. Learn to design RESTful APIs.
+2. Improve database management skills with SQL and MongoDB.
+3. Master authentication and security for backend systems.
+
